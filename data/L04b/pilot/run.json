@@ -1,0 +1,14 @@
+{
+ "spent": 50.93056870000008,
+ "by_model": {
+  "ergo": 50.93056870000008
+ },
+ "cap": 75.0,
+ "cap_reached": false,
+ "aborted": false,
+ "calls_done": 540,
+ "calls_planned": 540,
+ "gen_wall_s": 4634.7,
+ "worlds_complete": 60,
+ "eval_wall_s": 8.2
+}
